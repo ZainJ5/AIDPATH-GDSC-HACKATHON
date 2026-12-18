@@ -119,7 +119,7 @@ const STR = {
   hSeen: { ur: 'کیمرے کا مشاہدہ', en: 'Camera observation' },
   hTimeline: { ur: 'ٹائم لائن', en: 'Timeline' },
   hShare: { ur: 'خلاصہ شیئر کریں', en: 'Share summary' },
-  hNew: { ur: 'نیا سیشن', en: 'New session' },
+  hDone: { ur: 'مکمل', en: 'Done' },
   hBack: { ur: 'نقشہ دیکھیں', en: 'Watch the map' },
   stepsOf: { ur: 'قدم مکمل', en: 'steps completed' },
 

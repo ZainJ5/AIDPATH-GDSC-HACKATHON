@@ -110,5 +110,133 @@
     "license": "CC BY-SA 4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Application_of_Pressure_Dressing.svg",
     "note": "Illustration: gloved hand unrolling a wide emergency bandage and wrapping it around a forearm that already has several turns on it."
+  },
+  "snake-bite": {
+    "file": "/first-aid/snake-bite.jpg",
+    "title": "File:Pressure immobilisation technique on arm.jpg",
+    "author": "Rwfabc",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Pressure_immobilisation_technique_on_arm.jpg",
+    "note": "Photo: a forearm and hand wrapped from the fingers upward in a broad elastic bandage and kept still, with the bite site marked on the bandage by a circled cross (pressure-immobilisation bandage, not a tourniquet; no splint is shown)."
+  },
+  "heatstroke-cooling": {
+    "file": "/first-aid/heatstroke-cooling.jpg",
+    "title": "File:Corpsmen conduct heat casualty training DVIDS558136.jpg",
+    "author": "Lance Cpl. Kasey Peacock",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Corpsmen_conduct_heat_casualty_training_DVIDS558136.jpg",
+    "note": "Training photo: helpers pour ice water from a cooler over a man lying in a sheet that two others hold up at both ends, to cool him quickly (a military heat-casualty drill; the volunteer is smiling)."
+  },
+  "electric-shock": {
+    "file": "/first-aid/electric-shock.jpg",
+    "title": "File:SAFETY RULE №1 - REMOVE THE VOLTAGE BEFORE ANY ACTION AT ELECTRICAL WIRING.JPG",
+    "author": "Dmitry G",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:SAFETY_RULE_%E2%84%961_-_REMOVE_THE_VOLTAGE_BEFORE_ANY_ACTION_AT_ELECTRICAL_WIRING.JPG",
+    "note": "Photo: a hand reaching into a household distribution board and switching off a circuit breaker."
+  },
+  "water-rescue": {
+    "file": "/first-aid/water-rescue.jpg",
+    "title": "File:Royal Thai Air Force, Alaska Air National Guard pararescuemen train during Enduring Partners 2026 (9736306).jpg",
+    "author": "U.S. Air National Guard photo by Senior Airman Jordaan Kvale",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Royal_Thai_Air_Force,_Alaska_Air_National_Guard_pararescuemen_train_during_Enduring_Partners_2026_(9736306).jpg",
+    "note": "Photo: a rescuer stands on the edge of a pool holding a coiled throw rope whose line runs out to two people in the water; he stays out of the water himself."
+  },
+  "scene-safety": {
+    "file": "/first-aid/scene-safety.jpg",
+    "title": "File:Triangle de présignalisation.JPG",
+    "author": "Roulex 45",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Triangle_de_pr%C3%A9signalisation.JPG",
+    "note": "Photo: a red reflective warning triangle standing on the road surface, with a stopped car further up the road behind it."
+  },
+  "head-support": {
+    "file": "/first-aid/head-support.jpg",
+    "title": "File:Secourisme-01.jpg",
+    "author": "Rama",
+    "license": "CC BY-SA 2.0 fr",
+    "source": "https://commons.wikimedia.org/wiki/File:Secourisme-01.jpg",
+    "note": "Photo: a rescuer kneels at the head of a person lying on their back and holds the head still with both hands (faces are pixelated in the original)."
+  },
+  "burn-cover": {
+    "file": "/first-aid/burn-cover.jpg",
+    "title": "File:Iowa KFOR Soldiers conduct lifesaver training (6478823).jpg",
+    "author": "U.S. Army National Guard photo by Sgt. Jonathan Perdelwitz",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Iowa_KFOR_Soldiers_conduct_lifesaver_training_(6478823).jpg",
+    "note": "Training photo: a helper loosely wraps a clean white gauze dressing around another person's arm near the elbow (practice of a burn dressing; no real burn and no cling film is visible)."
+  },
+  "keep-warm": {
+    "file": "/first-aid/keep-warm.png",
+    "title": "File:Hypothermia-wrap.png",
+    "author": "Baedr-9439",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hypothermia-wrap.png",
+    "note": "Line drawing in three steps: a person lying on their back on a blanket, the sides and bottom of the blanket folded over them (arrows), then wrapped up completely with only the face showing."
+  },
+  "cold-pack": {
+    "file": "/first-aid/cold-pack.png",
+    "title": "File:Ice shin pain.svg",
+    "author": "InjuryMap",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ice_shin_pain.svg",
+    "note": "Flat illustration in pale colours: a lower leg raised on a rolled towel with a blue ice pack held against the shin."
+  },
+  "wound-cover": {
+    "file": "/first-aid/wound-cover.jpg",
+    "title": "File:Gauze in medical useage - wound.JPG",
+    "author": "Mattes",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Gauze_in_medical_useage_-_wound.JPG",
+    "note": "Photo: a square of gauze mesh laid over a graze on a knee; the skin around it is stained yellow-orange with antiseptic and a few small scratches are visible."
+  },
+  "choking-sign": {
+    "file": "/first-aid/choking-sign.jpg",
+    "title": "File:UniversalChokingSign.jpg",
+    "author": "US Army Medical Department Center and School, Fort Sam Houston, Texas",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:UniversalChokingSign.jpg",
+    "note": "Line drawing: a man with his mouth open clutching his throat with both hands crossed, the universal sign of choking."
+  },
+  "leg-splint": {
+    "file": "/first-aid/leg-splint.jpg",
+    "title": "File:Grierson 39c Entablillado de pierna con bastón y paraguas.JPG",
+    "author": "Cecilia Grierson",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Grierson_39c_Entablillado_de_pierna_con_bast%C3%B3n_y_paraguas.JPG",
+    "note": "Old engraving: a lower leg held straight between a walking stick and a folded umbrella, tied on with three strips of cloth above and below the injury."
+  },
+  "arm-splint": {
+    "file": "/first-aid/arm-splint.jpg",
+    "title": "File:Grierson 40a Entablillado del antebrazo.JPG",
+    "author": "Cecilia Grierson",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Grierson_40a_Entablillado_del_antebrazo.JPG",
+    "note": "Old engraving: a forearm resting on a flat board with a second padded splint on top, tied together with four cords; the hand is left free."
+  },
+  "running-water": {
+    "file": "/first-aid/running-water.jpg",
+    "title": "File:Tap-gb0fe5d2cc 1920.jpg",
+    "author": "Vien Hoang",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tap-gb0fe5d2cc_1920.jpg",
+    "note": "Photo: close-up of a tap with a steady stream of water running from it; no hand or other body part in the picture."
+  },
+  "aspirin": {
+    "file": "/first-aid/aspirin.jpg",
+    "title": "File:Regular strength enteric coated aspirin tablets.jpg",
+    "author": "Ragesoss",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Regular_strength_enteric_coated_aspirin_tablets.jpg",
+    "note": "Photo: loose round orange aspirin tablets spilled from a white bottle with no brand name showing (coated 325 mg tablets as sold in the USA; aspirin sold locally is often white)."
+  },
+  "note-time": {
+    "file": "/first-aid/note-time.jpg",
+    "title": "File:Wall clock.jpg",
+    "author": "Ikescs",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wall_clock.jpg",
+    "note": "Photo: a round quartz wall clock with large numerals showing about five past five, with a red second hand and two small weather dials on the face."
   }
 }

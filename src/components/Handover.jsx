@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { CheckCircle2, Map, RotateCcw, Share2 } from 'lucide-react';
+import { Check, CheckCircle2, Map, Share2 } from 'lucide-react';
 import { PROTOCOLS } from '../data/protocols.js';
 import { fmtClock } from '../sim/geo.js';
 import { useLang } from '../lib/i18n.jsx';
@@ -70,7 +70,7 @@ export default function Handover({ agent, sos, onDismiss }) {
         <div className="mt-5 grid grid-cols-3 gap-2">
           <button onClick={share} className="col-span-3 flex items-center justify-center gap-2 rounded-2xl bg-white py-3 text-[14.5px] font-extrabold text-ink-950"><Share2 size={17} /> {t('hShare')}</button>
           <button onClick={onDismiss} className="col-span-2 flex items-center justify-center gap-2 rounded-2xl border border-white/10 bg-ink-700 py-2.5 text-[13.5px] font-bold text-slate-100"><Map size={16} /> {t('hBack')}</button>
-          <button onClick={agent.end} className="flex items-center justify-center gap-2 rounded-2xl border border-white/10 bg-ink-700 py-2.5 text-[13.5px] font-bold text-slate-100"><RotateCcw size={15} /> {t('hNew')}</button>
+          <button onClick={agent.end} className="flex items-center justify-center gap-2 rounded-2xl border border-white/10 bg-ink-700 py-2.5 text-[13.5px] font-bold text-slate-100"><Check size={16} strokeWidth={3} /> {t('hDone')}</button>
         </div>
       </motion.div>
     </motion.div>
