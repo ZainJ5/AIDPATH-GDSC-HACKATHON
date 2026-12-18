@@ -542,7 +542,7 @@ export const PROTOCOLS = {
         hi: 'सर के नीचे नर्म चीज़ रखें। तह किया हुआ कपड़ा या तकिया सर के नीचे रख दें और गले के तंग कपड़े ढीले कर दें।',
       },
       {
-        img: 'seizure-protect',
+        img: ['note-time', 'seizure-protect'],
         timer: 300,
         ur: ['وقت دیکھیں', 'دیکھیں دورہ کتنی دیر رہتا ہے۔ اگر 5 منٹ سے زیادہ رہے تو یہ بہت سنگین ہے — عملے کو ضرور بتائیں۔'],
         en: ['Time the seizure', 'Note how long it lasts. More than 5 minutes is very serious — tell the crew.'],
@@ -679,7 +679,7 @@ export const PROTOCOLS = {
         hi: 'हाथ ना लगाएं, पहले बिजली बंद करें। {who} को हाथ मत लगाएं। पहले मेन स्विच बंद करें या प्लग निकाल दें।',
       },
       {
-        img: 'electric-shock',
+        img: 'dry-stick',
         ur: ['بجلی بند نہ ہو تو سوکھی لکڑی سے ہٹائیں', 'سوکھی لکڑی یا ربڑ پر کھڑے ہو کر سوکھے ڈنڈے یا پلاسٹک سے تار کو {who} سے دور دھکیلیں۔ دھات یا گیلی چیز ہرگز استعمال نہ کریں۔'],
         en: ['If you cannot cut power, use dry wood', 'Stand on dry wood or rubber and push the wire away with a dry wooden stick or plastic. Never use metal or anything wet.'],
         hi: 'बिजली बंद ना हो तो सूखी लकड़ी से हटाएं। सूखी लकड़ी या रबड़ पर खड़े होकर सूखे डंडे या प्लास्टिक से तार को {who} से दूर धकेलें। धात या गीली चीज़ हरगिज़ इस्तेमाल ना करें।',
