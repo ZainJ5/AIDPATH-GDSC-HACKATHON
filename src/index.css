@@ -1,5 +1,136 @@
-
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: #070A12;
+  color: #E8EDF7;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+button { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid #5CC8FF; outline-offset: 2px; border-radius: 6px; }
+
+/* Nastaliq needs far more vertical room than Latin text or it clips. */
+html[lang='ur'] [dir='rtl'] * { line-height: 2.05; }
+html[lang='ur'] [dir='rtl'] .tight, .tight { line-height: 1.15 !important; }
+
+.glass {
+  background: rgba(13, 19, 32, 0.78);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.thin-scroll { scrollbar-width: thin; scrollbar-color: #263149 transparent; }
+.thin-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+.thin-scroll::-webkit-scrollbar-thumb { background: #263149; border-radius: 6px; }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* ------------------------------------------------------------- map */
+.leaflet-container { background: #0A0F1A; font-family: inherit; }
+.map-dark .leaflet-tile-pane { filter: invert(1) hue-rotate(195deg) brightness(0.82) contrast(0.92) saturate(0.55); }
+.leaflet-control-attribution {
+  background: rgba(7, 10, 18, 0.6) !important;
+  color: #64748B !important;
+  font-size: 9px !important;
+  line-height: 1.4 !important;
+}
+.leaflet-control-attribution a { color: #94A3B8 !important; }
+.mk { background: none !important; border: 0 !important; }
+
+/* you */
+.mk-user { position: relative; width: 22px; height: 22px; }
+.mk-user i {
+  position: absolute; inset: 3px; border-radius: 50%;
+  background: #5CC8FF; border: 3px solid #fff;
+  box-shadow: 0 0 18px 4px rgba(92, 200, 255, 0.65);
+}
+.mk-user b {
+  position: absolute; inset: 0; border-radius: 50%;
+  border: 2px solid #5CC8FF; opacity: 0;
+  animation: mk-ring 2.6s ease-out infinite;
+}
+.mk-user b:nth-child(2) { animation-delay: 0.9s; }
+.mk-user b:nth-child(3) { animation-delay: 1.8s; }
+.mk-user em {
+  position: absolute; left: 50%; top: 100%; transform: translate(-50%, 3px);
+  font-style: normal; font-size: 9px; font-weight: 800; letter-spacing: 0.06em; line-height: 1.5 !important;
+  padding: 0 5px; border-radius: 6px; background: #5CC8FF; color: #06202E;
+}
+.is-sos .mk-user em { background: #FF3B52; color: #fff; }
+.is-sos .mk-user i { inset: 0; background: #FF3B52; box-shadow: 0 0 26px 8px rgba(255, 59, 82, 0.85); }
+.is-sos .mk-user b { border-color: #FF3B52; border-width: 3px; animation-duration: 1.5s; animation-name: mk-ring-big; }
+.is-sos .mk-user b:nth-child(2) { animation-delay: 0.5s; }
+.is-sos .mk-user b:nth-child(3) { animation-delay: 1s; }
+@keyframes mk-ring { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(4); opacity: 0; } }
+@keyframes mk-ring-big { 0% { transform: scale(1); opacity: 0.9; } 100% { transform: scale(11); opacity: 0; } }
+
+/* ambulance */
+.mk-amb { position: relative; width: 44px; height: 44px; display: grid; place-items: center; transition: opacity 0.4s, filter 0.4s; }
+.mk-amb .halo {
+  position: absolute; inset: 4px; border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--c) 45%, transparent), transparent 70%);
+}
+.mk-amb .car { position: relative; width: 18px; height: 34px; will-change: transform; filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.7)); }
+.mk-amb .tag {
+  position: absolute; left: 50%; top: 100%; transform: translate(-50%, -4px);
+  white-space: nowrap; font-size: 9px; font-weight: 700; letter-spacing: 0.02em;
+  padding: 1px 5px; border-radius: 6px; line-height: 1.5 !important;
+  background: rgba(7, 10, 18, 0.85); color: var(--c); border: 1px solid color-mix(in srgb, var(--c) 40%, transparent);
+}
+.is-dim .mk-amb { opacity: 0.35; filter: saturate(0.3); }
+.is-live .mk-amb .halo { animation: siren 0.7s steps(2, jump-none) infinite; inset: -6px; }
+.is-live .mk-amb .light { animation: lightbar 0.5s steps(2, jump-none) infinite; }
+.is-live .mk-amb .tag { background: var(--c); color: #070A12; border-color: transparent; }
+@keyframes siren {
+  0% { background: radial-gradient(circle, rgba(255, 59, 82, 0.75), transparent 68%); }
+  100% { background: radial-gradient(circle, rgba(92, 160, 255, 0.75), transparent 68%); }
+}
+@keyframes lightbar { 0% { fill: #FF3B52; } 100% { fill: #4F8CFF; } }
+
+/* volunteer */
+.mk-vol {
+  position: relative; width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center;
+  font-size: 10px; font-weight: 800; color: #1A1203; line-height: 1 !important;
+  background: #FFB627; border: 2px solid #FFF3D6;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.6);
+  transition: opacity 0.4s;
+}
+.mk-vol::after {
+  content: ''; position: absolute; inset: -2px; border-radius: 50%;
+  border: 2px solid #FFB627; opacity: 0;
+}
+.is-pinged .mk-vol::after { animation: mk-ring 1.2s ease-out infinite; }
+.is-live .mk-vol { background: #2EE6A6; border-color: #E6FFF6; }
+.is-live .mk-vol::after { border-color: #2EE6A6; animation: mk-ring 1.2s ease-out infinite; }
+.is-dim .mk-vol { opacity: 0.4; }
+
+/* hospital */
+.mk-hosp {
+  width: 26px; height: 26px; border-radius: 8px; display: grid; place-items: center;
+  background: #0B101B; border: 1.5px solid #2EE6A6; color: #2EE6A6;
+  font-weight: 800; font-size: 13px; line-height: 1 !important;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.6);
+}
+.is-target .mk-hosp { background: #2EE6A6; color: #062016; box-shadow: 0 0 20px 4px rgba(46, 230, 166, 0.6); }
+
+/* routes */
+.route-flow { stroke-dasharray: 3 13; animation: route-flow 0.9s linear infinite; }
+@keyframes route-flow { to { stroke-dashoffset: -32; } }
+
+.leaflet-tooltip.tip {
+  background: rgba(7, 10, 18, 0.92); color: #E8EDF7; border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px; padding: 4px 9px; font-size: 11px; font-weight: 600; line-height: 1.5;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+.leaflet-tooltip.tip::before { display: none; }
+.leaflet-tooltip.tip-eta { background: #FF3B52; border-color: transparent; color: #fff; font-weight: 800; font-size: 12px; }
+.leaflet-tooltip.tip-vol { background: #2EE6A6; border-color: transparent; color: #062016; font-weight: 800; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
